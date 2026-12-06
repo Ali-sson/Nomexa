@@ -9,10 +9,10 @@ const Navbar = () => {
   const navLinks = [
     { name: "Home", path: "/" },
     { name: "About", path: "/about" },
-    { name: "Our Technology", path: "#" },
+    { name: "Our Technology", path: "" },
     { name: "Impact", path: "/impact" },
-    { name: "Partnerships", path: "/#" },
-    { name: "Contact", path: "/#" },
+    { name: "Partnerships", path: "" },
+    { name: "Contact", path: "" },
   ];
 
   return (
