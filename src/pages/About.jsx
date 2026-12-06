@@ -1,5 +1,5 @@
 import Hero from "../components/Hero";
-import HeroImage from "../assets/HeroImage.png";
+import HeroImage from "../assets/HeroImage.webp";
 import AboutSection from "../components/AboutSection";
 import TeamImage from "../assets/TeamWork.png";
 import Footer from "../components/Footer";
