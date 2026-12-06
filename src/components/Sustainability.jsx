@@ -6,7 +6,7 @@ import {
   Users,
   ArrowRight,
 } from "lucide-react";
-import BackgroundImage from "../assets/farmland.png";
+import BackgroundImage from "../assets/farmland.webp";
 import { Link } from "react-router-dom";
 
 const defaultSolutions = [

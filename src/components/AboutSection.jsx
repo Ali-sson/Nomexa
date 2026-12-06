@@ -1,7 +1,7 @@
 
 import { Sprout, Leaf, Users, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
-import AboutImage from "../assets/aboutImage.png";
+import AboutImage from "../assets/aboutImage(1).webp";
 
 const values = [
   {

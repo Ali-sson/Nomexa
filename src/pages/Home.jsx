@@ -1,6 +1,6 @@
 
 import Hero from "../components/Hero";
-import HeroImage from "../assets/HeroImage1.png";
+import HeroImage from "../assets/HeroImage1.webp";
 import FocusAreas from "../components/FocusAreas";
 import Impact from "../components/Impact";
 import AboutSection from "../components/AboutSection";

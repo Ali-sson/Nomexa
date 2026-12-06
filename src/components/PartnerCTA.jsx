@@ -1,6 +1,6 @@
 
 import { FaArrowRight } from "react-icons/fa";
-import DefaultBackground from "../assets/ctaimg.png";
+import DefaultBackground from "../assets/ctaimg(1).webp";
 
 const PartnerCTA = ({
   backgroundImage = DefaultBackground,

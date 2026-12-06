@@ -12,6 +12,7 @@ const Hero = ({
   badgeDescription = "Resilient Communities.",
   showCTA = true,
   showBadge = true,
+  
   heroImageClassName = "",
 
 }) => {

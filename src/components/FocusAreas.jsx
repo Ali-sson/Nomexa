@@ -6,9 +6,9 @@ import {
   ArrowRight,
 } from "lucide-react";
 
-import IrrigationImage from "../assets/irrigation.png";
-import IotImage from "../assets/Iot.png";
-import HorticultureImage from "../assets/Horticulture.png";
+import IrrigationImage from "../assets/irrigation.webp";
+import IotImage from "../assets/Iot.webp";
+import HorticultureImage from "../assets/Horticulture.webp";
 
 const focusAreas = [
   {
