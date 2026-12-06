@@ -1,5 +1,5 @@
 import Hero from "../components/Hero";
-import HeroImpact from "../assets/HeroImpact.png";
+import HeroImpact from "../assets/HeroImpact.webp";
 import ImpactAtGlance from "../components/ImpactAtGlance";
 import ImpactAreas from "../components/ImpactAreas";
 import FeaturedProject from "../components/FeaturedProject";
